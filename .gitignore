@@ -1,0 +1,10 @@
+﻿bin/
+obj/
+node_modules/
+packages/
+*.user
+.vs/
+*.suo
+__pycache__/
+*.pyc
+pacific-attic-*.json

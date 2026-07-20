@@ -1,0 +1,355 @@
+﻿<Window x:Class="PolicyChatbot.EmployeeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PolicyChatbot"
+        Title="ENGRO CORPORATION" Height="700" Width="1200" MinHeight="600" MinWidth="800"
+        WindowStartupLocation="CenterScreen" 
+        Background="#F5F5F5" FontFamily="Segoe UI">
+    <Window.Resources>
+        <SolidColorBrush x:Key="PrimaryBlue" Color="#005A8D"/>
+        <SolidColorBrush x:Key="LightBlue" Color="#E6F2FF"/>
+        <SolidColorBrush x:Key="AccentGreen" Color="#4CAF50"/>
+        <SolidColorBrush x:Key="LightGray" Color="#F5F5F5"/>
+        <SolidColorBrush x:Key="DarkGray" Color="#333333"/>
+        <SolidColorBrush x:Key="White" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="Red" Color="#F44336"/>
+        <SolidColorBrush x:Key="ChatBackground" Color="#00793C"/>
+        <SolidColorBrush x:Key="InputBackground" Color="#FFD9D9D9"/>
+        <SolidColorBrush x:Key="InputForeground" Color="#FF686868"/>
+        <SolidColorBrush x:Key="SidebarBackground" Color="#0A5D34"/>
+        <Storyboard x:Key="OpenSidebar" x:Name="OpenSidebar" Storyboard.TargetProperty="Width" Storyboard.TargetName="Sidebar">
+            <DoubleAnimation From="0" To="300" Duration="0:0:0.3" DecelerationRatio="0.7"/>
+        </Storyboard>
+        <Storyboard x:Key="CloseSidebar" x:Name="CloseSidebar" Storyboard.TargetProperty="Width" Storyboard.TargetName="Sidebar">
+            <DoubleAnimation From="300" To="0" Duration="0:0:0.3" AccelerationRatio="0.7"/>
+        </Storyboard>
+        <local:MessageStyleConverter x:Key="MessageStyleConverter"/>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="{StaticResource White}"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Background" Value="{StaticResource PrimaryBlue}"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="4">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#004A7A"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="RoundedTextBoxStyle" TargetType="TextBox">
+            <Setter Property="Background" Value="{StaticResource InputBackground}"/>
+            <Setter Property="Foreground" Value="{StaticResource InputForeground}"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="BorderBrush" Value="#DDD"/>
+            <Setter Property="BorderThickness" Value="0,1,1,1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TextBox">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="{TemplateBinding BorderThickness}" 
+                                CornerRadius="30">
+                            <ScrollViewer x:Name="PART_ContentHost"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="RoundedButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource InputBackground}"/>
+            <Setter Property="Foreground" Value="{StaticResource InputForeground}"/>
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="10,0,0,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="#DDD" 
+                                BorderThickness="1" 
+                                CornerRadius="30">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#E0E0E0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="MessageStyle" TargetType="Border">
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="12"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="MaxWidth" Value="500"/>
+        </Style>
+        <Style x:Key="UserMessageStyle" BasedOn="{StaticResource MessageStyle}" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource LightBlue}"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+        </Style>
+        <Style x:Key="BotMessageStyle" BasedOn="{StaticResource MessageStyle}" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource White}"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+        </Style>
+        <Style x:Key="LoadingMessageStyle" BasedOn="{StaticResource MessageStyle}" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource LightGray}"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+        </Style>
+        <Style x:Key="NewChatButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource AccentGreen}"/>
+            <Setter Property="Foreground" Value="{StaticResource White}"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="IsHitTestVisible" Value="True"/>
+            <Setter Property="IsEnabled" Value="True"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="1" 
+                                CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#45A049"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="DeleteChatButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource Red}"/>
+            <Setter Property="Foreground" Value="{StaticResource White}"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="IsHitTestVisible" Value="True"/>
+            <Setter Property="IsEnabled" Value="True"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="1" 
+                                CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#D32F2F"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="PopupButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="{StaticResource DarkGray}"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#E0E0E0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="NewChatToolTipStyle" TargetType="ToolTip">
+            <Setter Property="Background" Value="{StaticResource AccentGreen}"/>
+            <Setter Property="Foreground" Value="{StaticResource White}"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Border x:Name="HeaderBorder" Background="{StaticResource PrimaryBlue}" Height="80" VerticalAlignment="Top"
+                MouseLeftButtonDown="Header_MouseLeftButtonDown">
+            <Grid Background="{StaticResource ChatBackground}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="MenuButton" Grid.Column="0" Width="40" Height="40" Margin="10"
+                        Background="Transparent" BorderThickness="0" Click="MenuButton_Click">
+                    <Path Data="M3,5H21V7H3V5 M3,11H21V13H3V11 M3,17H21V19H3V17Z" Fill="{StaticResource White}" Stretch="Uniform" Height="30" Width="30"/>
+                </Button>
+                <TextBlock Grid.Column="1" Text="ENGRO CORPORATION" Foreground="{StaticResource White}" FontSize="24" FontWeight="Bold"
+                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                <StackPanel x:Name="UserInfoPanel" Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,20,0">
+                    <Button x:Name="ProfileImageButton" Width="40" Height="40" Background="Transparent" BorderThickness="0" Click="ProfileImageButton_Click">
+                        <Border Width="40" Height="40" CornerRadius="20" Background="#6CA0D3">
+                            <TextBlock x:Name="ProfileInitial" Text="U" Foreground="{StaticResource White}" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </Button>
+                    <StackPanel Margin="5,0,0,0">
+                        <TextBlock x:Name="UserNameText" Text="User" Foreground="{StaticResource White}" FontWeight="SemiBold"/>
+                        <TextBlock x:Name="UserDesignationText" Text="Role, ID" Foreground="{StaticResource White}" FontSize="12" TextWrapping="Wrap" MaxWidth="150"/>
+                    </StackPanel>
+                </StackPanel>
+                <Popup x:Name="LogoutPopup" PlacementTarget="{Binding ElementName=ProfileImageButton}" 
+                       Placement="Bottom" StaysOpen="False" PopupAnimation="Fade">
+                    <Border Background="{StaticResource White}" BorderBrush="#DDD" BorderThickness="1" CornerRadius="4" Padding="10">
+                        <StackPanel>
+                            <Button x:Name="LogoutButton" Content="Logout" Click="LogoutButton_Click"
+                                    Style="{StaticResource PopupButtonStyle}"/>
+                            <Button x:Name="NewChatButton" Style="{StaticResource NewChatButtonStyle}" 
+                                    Click="NewChatButton_Click">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="+" FontSize="16" Margin="0,0,5,0"/>
+                                    <TextBlock Text="New Chat" FontSize="14"/>
+                                </StackPanel>
+                                <Button.ToolTip>
+                                    <ToolTip Content="Start a New Chat Session" Style="{StaticResource NewChatToolTipStyle}"/>
+                                </Button.ToolTip>
+                            </Button>
+                        </StackPanel>
+                    </Border>
+                </Popup>
+            </Grid>
+        </Border>
+        <Grid Margin="0,80,0,0">
+            <Border x:Name="Sidebar" Width="0" Background="{StaticResource SidebarBackground}" HorizontalAlignment="Left" 
+                    BorderBrush="#DDD" BorderThickness="0,0,1,0" Panel.ZIndex="10">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <StackPanel Grid.Row="0" Margin="20">
+                        <TextBlock x:Name="SidebarUserName" Text="User" FontWeight="SemiBold" FontSize="18" Foreground="{StaticResource White}" Margin="0,0,0,5"/>
+                        <TextBlock x:Name="SidebarUserDesignation" Text="Role, ID" Foreground="LightGray" FontSize="14" Margin="0,0,0,10" TextWrapping="Wrap" MaxWidth="260"/>
+                    </StackPanel>
+                    <Grid Grid.Row="1" Margin="0,20,0,0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0" Text="Previous Chats" FontWeight="SemiBold" Margin="20,5,0,10" Foreground="{StaticResource White}"/>
+                        <ListBox x:Name="PreviousChatsListBox" Grid.Row="1" 
+                                 BorderThickness="0" Background="Transparent" Foreground="{StaticResource White}"
+                                 SelectionChanged="PreviousChatsListBox_SelectionChanged">
+                            <ListBox.Resources>
+                                <Style TargetType="ListBoxItem">
+                                    <Setter Property="Foreground" Value="{StaticResource White}"/>
+                                    <Setter Property="Background" Value="Transparent"/>
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate TargetType="ListBoxItem">
+                                                <Border Background="{TemplateBinding Background}" Padding="5">
+                                                    <ContentPresenter/>
+                                                </Border>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsSelected" Value="True">
+                                            <Setter Property="Background" Value="#17814E"/>
+                                        </Trigger>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#17814E"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ListBox.Resources>
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding}" TextTrimming="CharacterEllipsis" 
+                                               Margin="5" MaxWidth="250"/>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </Grid>
+                    <Button x:Name="DeleteChatButton" Grid.Row="2" Content="Delete Chat" 
+                            Style="{StaticResource DeleteChatButtonStyle}" Click="DeleteChatButton_Click"
+                            ToolTip="Delete the selected chat" Margin="0,10"/>
+                </Grid>
+            </Border>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <ScrollViewer x:Name="MessageScrollViewer" Grid.Row="0" VerticalScrollBarVisibility="Auto">
+                    <ScrollViewer.Background>
+                        <SolidColorBrush Color="#00600c"/>
+                    </ScrollViewer.Background>
+                    <ItemsControl x:Name="ChatContainer" ItemsSource="{Binding Messages}" Margin="10">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Style="{Binding IsUser, Converter={StaticResource MessageStyleConverter}}">
+                                    <TextBlock Text="{Binding Text}" 
+                                               Foreground="Black" 
+                                               TextWrapping="Wrap"/>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+                <Border Grid.Row="1" Background="{StaticResource ChatBackground}" Padding="20" BorderBrush="#DDD" BorderThickness="0,1,0,0" CornerRadius="0">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Grid Grid.Column="0">
+                            <TextBox x:Name="QueryInputTextBox" Style="{StaticResource RoundedTextBoxStyle}" TextChanged="QueryInputTextBox_TextChanged"/>
+                            <TextBlock x:Name="PlaceholderTextBlock" Text="Type Your Question Here (e.g., 'What are the policies for my role?')" 
+                                       Foreground="{StaticResource InputForeground}" Margin="15,0,0,0" 
+                                       VerticalAlignment="Center" IsHitTestVisible="False"/>
+                        </Grid>
+                        <Button x:Name="AskButton" Grid.Column="1" Content="Ask" Style="{StaticResource RoundedButtonStyle}" Click="AskButton_Click"/>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>
