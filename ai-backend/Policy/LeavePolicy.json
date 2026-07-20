@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 361,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Casual leave expires at year-end, sick leave accumulates up to 24 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 362,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 24 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 363,
+    "PolicyId": "02",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Casual leave expires at year-end, sick leave accumulates up to 24 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 364,
+    "PolicyId": "02",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 24 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 365,
+    "PolicyId": "03",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 24 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 366,
+    "PolicyId": "03",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "12 days (1 day/month, carry up to 24 days)",
+    "CasualLeave": "10 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "2 days (Approval needed for more than 2 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 24 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 367,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "15 days (1.25 days/month, carry up to 30 days)",
+    "CasualLeave": "12 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "3 days (Approval needed for more than 3 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 30 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 368,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "15 days (1.25 days/month, carry up to 30 days)",
+    "CasualLeave": "12 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "3 days (Approval needed for more than 3 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 30 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 369,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "15 days (1.25 days/month, carry up to 30 days)",
+    "CasualLeave": "15 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "4 days (Approval needed for more than 4 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 30 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 370,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "20 days (1.67 days/month, carry up to 40 days)",
+    "CasualLeave": "15 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "4 days (Approval needed for more than 4 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 40 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 371,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "20 days (1.67 days/month, carry up to 40 days)",
+    "CasualLeave": "15 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "5 days (Approval needed for more than 5 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 40 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 372,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "25 days (2.08 days/month, carry up to 50 days)",
+    "CasualLeave": "20 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "5 days (Approval needed for more than 5 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 50 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 373,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "20 days (1.67 days/month, carry up to 40 days)",
+    "CasualLeave": "20 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "5 days (Approval needed for more than 5 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 40 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 374,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "25 days (2.08 days/month, carry up to 50 days)",
+    "CasualLeave": "20 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "5 days (Approval needed for more than 5 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 50 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 375,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "25 days (2.08 days/month, carry up to 50 days)",
+    "CasualLeave": "20 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "7 days (Approval needed for more than 7 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 50 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 376,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "30 days (2.5 days/month, carry up to 60 days)",
+    "CasualLeave": "20 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "7 days (Approval needed for more than 7 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 60 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 377,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "30 days (2.5 days/month, carry up to 60 days)",
+    "CasualLeave": "25 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "7 days (Approval needed for more than 7 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 60 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 378,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "35 days (2.92 days/month, carry up to 70 days)",
+    "CasualLeave": "25 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "7 days (Approval needed for more than 7 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 70 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 379,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "SickLeave": "35 days (2.92 days/month, carry up to 70 days)",
+    "CasualLeave": "30 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "10 days (Approval needed for more than 10 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 70 days, excess is not carried forward",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 380,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "SickLeave": "40 days (3.33 days/month, carry up to 80 days)",
+    "CasualLeave": "30 days (Expires at year-end)",
+    "ConsecutiveCasualDays": "10 days (Approval needed for more than 10 consecutive days)",
+    "LeaveExpiration": "Sick leave accumulates up to 80 days, excess is not carried forward",
+    "Version": "1.1"
+  }
+]

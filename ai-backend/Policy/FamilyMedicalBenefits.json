@@ -1,0 +1,222 @@
+[
+    {
+      "md_id": "181",
+      "Version": "1.1",
+      "PolicyId": "01",
+      "Role": "ResearchAssistant",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Employees must disclose all medical expense claims within 30 days via the HR portal, compliant with Pakistan Health Regulatory Authority (PHRA) guidelines. Includes: hospitalization records, outpatient treatments, prescriptions, and dependent eligibility proofs (e.g., CNIC, marriage certificate). Bilingual submission (Urdu/English) required per Companies Act 2017, Article 19.",
+      "ProhibitedActivities": "No submission of fraudulent claims or expenses exceeding the annual allowance of PKR 30,000. No reimbursement for non-covered expenses (e.g., cosmetic procedures) per Pakistan Medical and Dental Council (PMDC) regulations. No use of allowance for non-dependents as defined by PHRA.",
+      "ResolutionProcess": "HR reviews claims with Finance within 48 hours. Disputes referred to the Employee Benefits Committee, compliant with SECP Corporate Governance Regulations 2019, within 7 days. Appeals may be filed with PHRA within 30 days.",
+      "Consequences": "First violation: Written warning + mandatory PHRA compliance training. Second: Suspension of benefits for 6 months, reported to PMDC. Third: Termination and potential blacklisting by Pakistan Insurance Regulatory Authority (IRA)."
+    },
+    {
+      "md_id": "182",
+      "Version": "1.1",
+      "PolicyId": "01",
+      "Role": "ResearchAssistant",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Disclosure of claims within 25 days via PHRA-approved portal, including: hospital invoices, diagnostic test receipts, and dependent CNIC copies. Claims over PKR 20,000 require FBR tax clearance certificate. Bilingual attestation (Urdu/English) mandatory per FBR rules.",
+      "ProhibitedActivities": "No claims for unapproved providers listed by PMDC. No reimbursement for expenses exceeding PKR 40,000 annually. No submission of claims for non-eligible dependents (e.g., extended family) per PHRA guidelines.",
+      "ResolutionProcess": "Department Head and PHRA representative review within 5 days. Fraudulent claims escalated to Pakistan Medical Commission (PMC) for investigation.",
+      "Consequences": "First violation: 3-month benefit suspension. Second: Forfeiture of annual allowance, reported to IRA. Third: Termination and potential PMDC ethics violation filing."
+    },
+    {
+      "md_id": "183",
+      "Version": "1.1",
+      "PolicyId": "02",
+      "Role": "Associate",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Full disclosure of medical claims within 30 days, including: invoices for hospitalization, outpatient treatments, and prescriptions. Dependent eligibility (spouse, children) must comply with PHRA and SECP Corporate Governance Regulations 2019. Submission via HR portal mandatory.",
+      "ProhibitedActivities": "No claims exceeding PKR 50,000 without prior HR approval. No reimbursement for non-PHRA-approved facilities. No misuse of allowance for personal expenses per Pakistan Penal Code Section 403.",
+      "ResolutionProcess": "HR and Legal review within 7 days, with potential referral to PHRA Compliance Office. Final decision per Companies Act 2017 Section 166.",
+      "Consequences": "First violation: Mandatory PHRA compliance training. Second: 50% allowance reduction per Income Tax Ordinance 2001. Third: Termination and IRA disclosure."
+    },
+    {
+      "md_id": "184",
+      "Version": "1.1",
+      "PolicyId": "02",
+      "Role": "Associate",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Comprehensive claim disclosure within 25 days, including: receipts for laboratory tests, preventive care, and dependent treatments. Claims require notarized affidavit per Qanun-e-Shahadat Order 1984. PHRA portal submission mandatory.",
+      "ProhibitedActivities": "No claims for expenses incurred outside Pakistan without PMDC approval. No reimbursement exceeding PKR 60,000 annually. No claims for non-dependent relatives per PHRA regulations.",
+      "ResolutionProcess": "Joint review by HR and PHRA-nominated auditor within 5 days. Binding arbitration per Pakistan Arbitration Act 1940 for disputes.",
+      "Consequences": "First violation: Public warning in company newsletter. Second: 12-month benefit suspension. Third: Termination and FBR tax audit trigger."
+    },
+    {
+      "md_id": "185",
+      "Version": "1.1",
+      "PolicyId": "03",
+      "Role": "Analyst",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Claim disclosure within 20 days, including: hospitalization invoices, prescription receipts, and dependent eligibility proofs. Must comply with PHRA Non-Banking Finance Companies Regulations. Quarterly FBR tax clearance required for claims over PKR 50,000.",
+      "ProhibitedActivities": "No claims for non-essential treatments (e.g., elective surgeries) per PMDC guidelines. No reimbursement exceeding PKR 70,000. No submission of claims without PHRA-approved provider certification.",
+      "ResolutionProcess": "HR and Internal Audit review per PHRA guidelines. Fraudulent claims escalated to PMC for investigation.",
+      "Consequences": "First violation: 25% allowance reduction. Second: 6-month benefit freeze, reported to IRA. Third: Termination and PMDC ethics referral."
+    },
+    {
+      "md_id": "186",
+      "Version": "1.1",
+      "PolicyId": "03",
+      "Role": "Analyst",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Enhanced disclosure within 20 days, including: full medical expense records, dependent CNIC copies, and PHRA provider certifications. Bi-monthly FBR tax clearance required for claims over PKR 60,000.",
+      "ProhibitedActivities": "No claims for unverified providers per PMDC standards. No reimbursement exceeding PKR 80,000. No claims for non-covered expenses (e.g., alternative therapies) per PHRA rules.",
+      "ResolutionProcess": "Forensic audit by PHRA-registered firm. Findings presented to PMC if discrepancies are found.",
+      "Consequences": "First violation: 50% allowance reduction. Second: 12-month benefit suspension, reported to IRA. Third: Termination and potential PMC sanctions."
+    },
+    {
+      "md_id": "187",
+      "Version": "1.1",
+      "PolicyId": "04",
+      "Role": "AssistantManager",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Comprehensive claim disclosure within 20 days, including: hospitalization records, diagnostic test receipts, and dependent eligibility proofs. Must comply with PHRA Prudential Regulations. Submission via HR portal mandatory.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 90,000. No claims for non-dependents (e.g., parents) per PHRA guidelines.",
+      "ResolutionProcess": "HR-Legal review with potential referral to PHRA Compliance Office. Binding per Companies Act 2017.",
+      "Consequences": "First violation: Reprimand + 6-month benefit freeze. Second: Demotion per Industrial Relations Act 2012. Third: Termination and IRA disclosure."
+    },
+    {
+      "md_id": "188",
+      "Version": "1.1",
+      "PolicyId": "04",
+      "Role": "AssistantManager",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Immediate claim disclosure (15 days), including: outpatient treatment receipts, prescription records, and dependent CNIC copies. Bi-monthly PHRA e-filing required for claims over PKR 80,000.",
+      "ProhibitedActivities": "No claims for non-essential treatments (e.g., cosmetic procedures) per PMDC standards. No reimbursement exceeding PKR 100,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Forensic review by PHRA-approved auditor. Electronic evidence collected per Electronic Transactions Ordinance 2002.",
+      "Consequences": "First violation: Public reprimand + 12-month benefit freeze. Second: 24-month benefit suspension. Third: Termination and potential PMC ethics violation filing."
+    },
+    {
+      "md_id": "189",
+      "Version": "1.1",
+      "PolicyId": "05",
+      "Role": "DeputyManager",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Immediate claim disclosure (12 days), including: hospitalization invoices, preventive care receipts, and dependent eligibility proofs. Monthly PHRA Asset Declaration required for claims over PKR 90,000.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 110,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Benefits Review Committee per PHRA guidelines. Includes independent auditor from IRA.",
+      "Consequences": "First violation: 6-month benefit suspension. Second: 12-month benefit freeze, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "190",
+      "Version": "1.1",
+      "PolicyId": "05",
+      "Role": "DeputyManager",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Real-time claim disclosure (10 days), including: diagnostic test receipts, prescription records, and dependent CNIC copies. Daily PHRA reporting required for claims over PKR 100,000.",
+      "ProhibitedActivities": "No claims for unverified providers per PMDC standards. No reimbursement exceeding PKR 120,000. No claims for non-dependents per PHRA guidelines.",
+      "ResolutionProcess": "Benefits Review Committee investigation with PMC support. May trigger PHRA compliance audit.",
+      "Consequences": "First violation: 6-month benefit suspension. Second: Allowance forfeiture, reported to IRA. Third: Termination and potential PMC ethics referral."
+    },
+    {
+      "md_id": "191",
+      "Version": "1.1",
+      "PolicyId": "06",
+      "Role": "SeniorManager",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Instant claim disclosure (10 days), including: hospitalization records, outpatient treatment receipts, and dependent eligibility proofs. Pre-approval required per PHRA Compliance Manual.",
+      "ProhibitedActivities": "No claims for non-essential treatments per PMDC guidelines. No reimbursement exceeding PKR 130,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Executive Committee review per PHRA Corporate Governance guidelines. Mandatory IRA disclosure if material.",
+      "Consequences": "First violation: 12-month benefit freeze. Second: Allowance forfeiture, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "192",
+      "Version": "1.1",
+      "PolicyId": "06",
+      "Role": "SeniorManager",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Continuous claim disclosure (8 days), including: prescription records, diagnostic test receipts, and dependent CNIC copies. 24/7 monitoring per PHRA guidelines.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 140,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Expedited review with PHRA involvement. May trigger PMC investigation.",
+      "Consequences": "First violation: 12-month benefit suspension. Second: Allowance forfeiture, reported to IRA. Third: Termination and potential PMC ethics violation filing."
+    },
+    {
+      "md_id": "193",
+      "Version": "1.1",
+      "PolicyId": "07",
+      "Role": "GeneralManager",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Real-time claim disclosure (7 days), including: hospitalization invoices, preventive care receipts, and dependent eligibility proofs. Quarterly PHRA wealth statements required.",
+      "ProhibitedActivities": "No claims for non-essential treatments per PMDC guidelines. No reimbursement exceeding PKR 150,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Full Committee review per PHRA Corporate Governance guidelines. Mandatory IRA disclosure within 24 hours.",
+      "Consequences": "First violation: 12-month benefit freeze. Second: Allowance forfeiture, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "194",
+      "Version": "1.1",
+      "PolicyId": "07",
+      "Role": "GeneralManager",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Constant claim disclosure (7 days), including: outpatient treatment receipts, prescription records, and dependent CNIC copies. Bi-weekly PHRA reporting required.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 160,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Emergency Committee meeting with PHRA observer. Mandatory IRA disclosure within 24 hours.",
+      "Consequences": "First violation: 24-month benefit freeze. Second: Allowance forfeiture, reported to PMC. Third: Termination and potential PMC ethics referral."
+    },
+    {
+      "md_id": "195",
+      "Version": "1.1",
+      "PolicyId": "08",
+      "Role": "Director",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Instantaneous claim disclosure (5 days), including: hospitalization records, diagnostic test receipts, and dependent eligibility proofs. Annual PHRA forensic audit required.",
+      "ProhibitedActivities": "No claims for non-essential treatments per PMDC guidelines. No reimbursement exceeding PKR 170,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Full Committee review with PHRA-nominated auditor. Mandatory IRA disclosure within 24 hours.",
+      "Consequences": "First violation: 24-month benefit suspension. Second: Allowance forfeiture, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "196",
+      "Version": "1.1",
+      "PolicyId": "08",
+      "Role": "Director",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Continuous claim disclosure (5 days), including: prescription records, outpatient treatment receipts, and dependent CNIC copies. Real-time PHRA reporting required.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 180,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Emergency Committee meeting with PHRA observer. Mandatory IRA disclosure within 4 hours.",
+      "Consequences": "First violation: 24-month benefit suspension. Second: Allowance forfeiture, reported to PMC. Third: Termination and potential PMC ethics violation filing."
+    },
+    {
+      "md_id": "197",
+      "Version": "1.1",
+      "PolicyId": "09",
+      "Role": "VicePresident",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Atomic-level claim disclosure (3 days), including: hospitalization invoices, diagnostic test receipts, and dependent eligibility proofs. Daily PHRA e-filing required.",
+      "ProhibitedActivities": "No claims for non-essential treatments per PMDC guidelines. No reimbursement exceeding PKR 190,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Special Committee review with PHRA participation. Mandatory IRA disclosure within 2 hours.",
+      "Consequences": "First violation: 24-month benefit freeze. Second: Allowance forfeiture, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "198",
+      "Version": "1.1",
+      "PolicyId": "09",
+      "Role": "VicePresident",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Pre-emptive claim disclosure (3 days), including: outpatient treatment receipts, prescription records, and dependent CNIC copies. Real-time PHRA monitoring required.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 200,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Immediate Committee review with PHRA Chair. Mandatory IRA disclosure within 2 hours.",
+      "Consequences": "First violation: 24-month benefit suspension. Second: Allowance forfeiture, reported to PMC. Third: Termination and potential PMC ethics referral."
+    },
+    {
+      "md_id": "199",
+      "Version": "1.1",
+      "PolicyId": "10",
+      "Role": "President",
+      "ExperienceRange": "0-1 years",
+      "DisclosureRequirement": "Pre-cognitive claim disclosure (2 days), including: hospitalization records, diagnostic test receipts, and dependent eligibility proofs. 24/7 PHRA surveillance required.",
+      "ProhibitedActivities": "No claims for non-essential treatments per PMDC guidelines. No reimbursement exceeding PKR 210,000. No claims for unverified dependents per PHRA rules.",
+      "ResolutionProcess": "Immediate independent review with PHRA and PMC. Mandatory IRA disclosure within 1 hour.",
+      "Consequences": "First violation: 24-month benefit freeze. Second: Allowance forfeiture, reported to PMC. Third: Termination and IRA sanctions."
+    },
+    {
+      "md_id": "200",
+      "Version": "1.1",
+      "PolicyId": "10",
+      "Role": "President",
+      "ExperienceRange": "1-2 years",
+      "DisclosureRequirement": "Prescient claim disclosure using PHRA-approved tools, including: outpatient treatment receipts, prescription records, and dependent CNIC copies. Real-time PHRA integration required.",
+      "ProhibitedActivities": "No claims for treatments at non-PHRA-approved facilities. No reimbursement exceeding PKR 220,000. No claims for non-covered expenses per PMDC regulations.",
+      "ResolutionProcess": "Instantaneous PHRA/PMC/IRA tripartite review. Mandatory IRA disclosure within 1 hour.",
+      "Consequences": "First violation: 24-month benefit suspension. Second: Allowance forfeiture, reported to PMC. Third: Termination and potential PMC ethics violation filing."
+    }
+  ]

@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 301,
+    "Version": "1.1",
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 302,
+    "Version": "1.1",
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 303,
+    "Version": "1.1",
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 304,
+    "Version": "1.1",
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 305,
+    "Version": "1.1",
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 306,
+    "Version": "1.1",
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "N/A",
+    "LeavePurpose": "Not eligible for vehicle purchase policy",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Policy does not apply to this role"
+  },
+  {
+    "md_id": 307,
+    "Version": "1.1",
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 30,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 308,
+    "Version": "1.1",
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 40,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 309,
+    "Version": "1.1",
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 40,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 310,
+    "Version": "1.1",
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 50,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 311,
+    "Version": "1.1",
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 50,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 312,
+    "Version": "1.1",
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 60,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 313,
+    "Version": "1.1",
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 60,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 314,
+    "Version": "1.1",
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 70,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 315,
+    "Version": "1.1",
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 70,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 316,
+    "Version": "1.1",
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 80,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 317,
+    "Version": "1.1",
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 80,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 318,
+    "Version": "1.1",
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 100,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 319,
+    "Version": "1.1",
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "InstallmentAmount": "Up to 100,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  },
+  {
+    "md_id": 320,
+    "Version": "1.1",
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "InstallmentAmount": "Up to 120,000 PKR monthly installment",
+    "LeavePurpose": "Vehicle purchase to enhance work-related mobility",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company",
+    "ApprovalProcess": "Application with vehicle details to be submitted to HR for review and approval"
+  }
+]

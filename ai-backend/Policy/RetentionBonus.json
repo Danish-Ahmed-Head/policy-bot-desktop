@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 521,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 50,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 522,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 50,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 523,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 100,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 524,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 100,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 525,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 200,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 526,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 250,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward contributions to company goals",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment and achieved a 'Meets Expectations' or higher performance rating",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager and HR approval within 30 days of review cycle",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 527,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 300,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward leadership contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved a 'Meets Expectations' or higher performance rating, and demonstrated leadership in team projects",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, department head, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 528,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 300,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward leadership contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved a 'Meets Expectations' or higher performance rating, and demonstrated leadership in team projects",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, department head, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 529,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 350,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward leadership contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved a 'Meets Expectations' or higher performance rating, and demonstrated leadership in team projects",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, department head, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 530,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 350,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward leadership contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved a 'Meets Expectations' or higher performance rating, and demonstrated leadership in team projects",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, department head, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 531,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 400,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and contributed to strategic initiatives",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, VP, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 532,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 450,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and contributed to strategic initiatives",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, VP, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 533,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 500,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and contributed to strategic initiatives",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, VP, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 534,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 500,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic contributions",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and contributed to strategic initiatives",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with manager, VP, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 535,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 700,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven measurable organizational impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with VP, CEO, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 536,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 700,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven measurable organizational impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with VP, CEO, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 537,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 900,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven measurable organizational impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with VP, CEO, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 538,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 1,000,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward strategic leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven measurable organizational impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with VP, CEO, and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 539,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "BonusAmount": "Up to PKR 1,200,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward executive leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven significant company-wide impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with Board and HR approval within 30 days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 540,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "BonusAmount": "Up to PKR 1,500,000",
+    "BonusPurpose": "Retention bonus to encourage long-term commitment and reward executive leadership",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment, achieved an 'Exceeds Expectations' or higher performance rating, and driven significant company-wide impact",
+    "ApprovalProcess": "Bonus eligibility assessed annually based on performance review, with Board and HR approval within 30 days",
+    "Version": "1.1"
+  }
+]

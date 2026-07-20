@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 421,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance skill development and career growth",
+    "ProgramDetails": "Mentorship provided by a senior employee or manager to guide career development, project work, and technical skills, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 422,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance leadership and technical skills",
+    "ProgramDetails": "Mentorship includes advanced project management and leadership guidance from senior employees, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 423,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop career-focused skills and competencies",
+    "ProgramDetails": "Program includes training on job-specific skills, communication, and career advice from experienced employees, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 424,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop strategic thinking and leadership capabilities",
+    "ProgramDetails": "Mentorship involves training on project management, decision-making, and leadership skills, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 425,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to gain deeper insights into the company's strategic goals and career growth",
+    "ProgramDetails": "Mentorship includes guidance on performance evaluation, company culture, and skill enhancement, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 426,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to focus on enhancing leadership and decision-making skills",
+    "ProgramDetails": "Mentorship includes exposure to higher-level management strategies and leadership principles, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 427,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop managerial skills and career advancement strategies",
+    "ProgramDetails": "Mentorship focuses on enhancing leadership qualities, communication, and team management, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 428,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to further develop leadership, strategy, and people management skills",
+    "ProgramDetails": "Mentorship involves coaching on effective decision-making, strategy development, and conflict management, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 429,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance leadership, communication, and problem-solving skills",
+    "ProgramDetails": "Mentorship focuses on guiding employees in developing leadership strategies, team-building, and innovation, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 430,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance leadership and executive-level decision-making",
+    "ProgramDetails": "Mentorship involves exposure to senior management decision-making processes and strategic planning, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 431,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop strategic leadership and organizational management skills",
+    "ProgramDetails": "Mentorship focuses on enhancing senior leadership skills, strategic planning, and cross-functional management, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 432,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance executive leadership, decision-making, and team management",
+    "ProgramDetails": "Mentorship involves learning high-level decision-making, financial management, and leadership development, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 433,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop high-level leadership and strategic management skills",
+    "ProgramDetails": "Mentorship includes guidance on executive decision-making, organizational strategy, and innovation, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 434,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance skills in leading high-performing teams and making strategic decisions",
+    "ProgramDetails": "Mentorship involves coaching on improving leadership qualities, financial decision-making, and organizational growth, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 435,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to enhance executive decision-making, strategic leadership, and organizational influence",
+    "ProgramDetails": "Mentorship focuses on high-level strategy development, leadership, and managing organizational change, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 436,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to refine executive skills in corporate governance, strategy, and leadership",
+    "ProgramDetails": "Mentorship provides exposure to board-level decision-making, corporate governance, and strategic management, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 437,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop executive leadership and decision-making strategies",
+    "ProgramDetails": "Mentorship focuses on enhancing strategic decision-making, financial oversight, and executive leadership skills, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 438,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to refine leadership skills and influence organizational strategy",
+    "ProgramDetails": "Mentorship involves coaching on company-wide strategy development, organizational change, and executive leadership, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 439,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop world-class executive leadership and strategic oversight skills",
+    "ProgramDetails": "Mentorship focuses on global leadership, corporate governance, and high-level strategic decision-making, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 3 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 440,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "MentorshipProgram": "Eligible for mentorship program to develop influence and global strategic leadership skills",
+    "ProgramDetails": "Mentorship involves direct guidance from the CEO and other C-suite leaders on driving organizational success, with quarterly progress reviews",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of employment with the company and demonstrate commitment to professional growth",
+    "ApprovalProcess": "Mentorship request must be submitted to HR for matching with a mentor within 10 business days",
+    "Version": "1.1"
+  }
+]

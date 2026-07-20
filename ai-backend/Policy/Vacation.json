@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 681,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "14 days of paid vacation per year",
+    "VacationScheduling": "Requires a minimum of 30 days advance written notice via online HR portal to direct supervisor, subject to workload assessment",
+    "ConsecutiveVacationDays": "Maximum of 7 consecutive days allowed per vacation request, with flexibility for emergencies upon approval",
+    "CarryForwardPolicy": "Up to 3 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 682,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "14 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, subject to manager approval and team coverage plan",
+    "ConsecutiveVacationDays": "Maximum of 10 consecutive vacation days allowed, pending manager approval and project timelines",
+    "CarryForwardPolicy": "Up to 5 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 683,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "16 days of paid vacation per year",
+    "VacationScheduling": "Requires a minimum of 30 days advance notice via online HR portal, considering team workload and coverage",
+    "ConsecutiveVacationDays": "Maximum of 7 consecutive days allowed per vacation request, with flexibility for special circumstances",
+    "CarryForwardPolicy": "Up to 4 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 684,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "16 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with manager approval and team coordination plan",
+    "ConsecutiveVacationDays": "Maximum of 10 consecutive vacation days allowed, pending manager approval and business needs",
+    "CarryForwardPolicy": "Up to 6 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 685,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "18 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, pending manager approval and project deadlines",
+    "ConsecutiveVacationDays": "Maximum of 10 consecutive vacation days allowed, with flexibility for critical personal needs",
+    "CarryForwardPolicy": "Up to 5 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 686,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "18 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with manager approval and contingency plan",
+    "ConsecutiveVacationDays": "Maximum of 12 consecutive vacation days allowed, pending manager approval and workload assessment",
+    "CarryForwardPolicy": "Up to 7 unused vacation days can be carried forward to the next calendar year, expiring by Q1 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 687,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "20 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, pending direct manager approval and team coverage",
+    "ConsecutiveVacationDays": "Maximum of 14 consecutive vacation days allowed, with manager consultation for extended absences",
+    "CarryForwardPolicy": "Up to 7 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 688,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "20 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval for extended leaves",
+    "ConsecutiveVacationDays": "Maximum of 14 consecutive vacation days allowed, pending senior management approval",
+    "CarryForwardPolicy": "Up to 8 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 689,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "22 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with management approval and team transition plan",
+    "ConsecutiveVacationDays": "Maximum of 15 consecutive vacation days allowed, with contingency planning",
+    "CarryForwardPolicy": "Up to 8 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 690,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "22 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval and coverage plan",
+    "ConsecutiveVacationDays": "Maximum of 15 consecutive vacation days allowed, pending senior management approval",
+    "CarryForwardPolicy": "Up to 10 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 691,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "25 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval and succession plan",
+    "ConsecutiveVacationDays": "Maximum of 18 consecutive vacation days allowed, with contingency measures in place",
+    "CarryForwardPolicy": "Up to 10 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 692,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "25 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval and team coverage",
+    "ConsecutiveVacationDays": "Maximum of 18 consecutive vacation days allowed, pending senior management approval",
+    "CarryForwardPolicy": "Up to 12 unused vacation days can be carried forward to the next calendar year, expiring by Q2 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 693,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "28 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval and contingency plan",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, with succession planning",
+    "CarryForwardPolicy": "Up to 12 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 694,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "28 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with senior management approval and business continuity plan",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, pending senior management approval",
+    "CarryForwardPolicy": "Up to 14 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 695,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "30 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with board approval for absences exceeding 14 days",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, with contingency measures approved by board",
+    "CarryForwardPolicy": "Up to 14 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 696,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "30 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with board approval for absences exceeding 14 days",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, pending board approval and succession plan",
+    "CarryForwardPolicy": "Up to 15 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 697,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "30 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with board approval for absences exceeding 14 days",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, with board-approved contingency plan",
+    "CarryForwardPolicy": "Up to 15 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 698,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "30 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 30 days advance notice via online HR portal, with board approval for absences exceeding 14 days",
+    "ConsecutiveVacationDays": "Maximum of 21 consecutive vacation days allowed, pending board approval and succession plan",
+    "CarryForwardPolicy": "Up to 18 unused vacation days can be carried forward to the next calendar year, expiring by Q3 end",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 699,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "AnnualVacationDays": "35 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 60 days advance notice via online HR portal, with board approval and detailed succession plan",
+    "ConsecutiveVacationDays": "Up to 25 consecutive vacation days allowed, with board-approved contingency measures",
+    "CarryForwardPolicy": "Unlimited carry-forward of unused vacation days, subject to board review",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 700,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "AnnualVacationDays": "35 days of paid vacation per year",
+    "VacationScheduling": "Minimum of 60 days advance notice via online HR portal, with board approval and comprehensive succession plan",
+    "ConsecutiveVacationDays": "Up to 25 consecutive vacation days allowed, pending board approval and business continuity measures",
+    "CarryForwardPolicy": "Unlimited carry-forward of unused vacation days, subject to annual board review",
+    "Version": "1.1"
+  }
+]

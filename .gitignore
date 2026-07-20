@@ -1,4 +1,4 @@
-﻿bin/
+bin/
 obj/
 node_modules/
 packages/
@@ -8,3 +8,18 @@ packages/
 __pycache__/
 *.pyc
 pacific-attic-*.json
+
+# AI backend - secrets, model, venv, generated indices (never commit)
+ai-backend/venv/
+ai-backend/models/
+ai-backend/**/*.gguf
+ai-backend/**/*.pkl
+ai-backend/**/*.pkl.gz
+ai-backend/faiss_index_policy_*/
+ai-backend/vector_index/
+ai-backend/.env
+ai-backend/**/serviceAccountKey.json
+ai-backend/**/*serviceAccount*.json
+*.log
+.env
+serviceAccountKey.json

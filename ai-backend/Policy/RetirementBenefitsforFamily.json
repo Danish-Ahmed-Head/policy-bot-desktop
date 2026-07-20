@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": 541,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Research Assistants are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 542,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 100,000 for immediate family members",
+    "BenefitDetails": "Research Assistants become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 543,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Associates are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 544,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 150,000 for immediate family members",
+    "BenefitDetails": "Associates become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 545,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Analysts are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 546,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 200,000 for immediate family members",
+    "BenefitDetails": "Analysts become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 547,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Assistant Managers are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 548,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 300,000 for immediate family members",
+    "BenefitDetails": "Assistant Managers become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 549,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Deputy Managers are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 550,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 400,000 for immediate family members",
+    "BenefitDetails": "Deputy Managers become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 551,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Senior Managers are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 552,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 500,000 for immediate family members",
+    "BenefitDetails": "Senior Managers become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 553,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "General Managers are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 554,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 600,000 for immediate family members",
+    "BenefitDetails": "General Managers become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 555,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Directors are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 556,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 700,000 for immediate family members",
+    "BenefitDetails": "Directors become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 557,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Vice Presidents are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 558,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 800,000 for immediate family members",
+    "BenefitDetails": "Vice Presidents become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 559,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "RetirementBenefit": "No retirement benefits for immediate family",
+    "BenefitDetails": "Presidents are not eligible for family retirement benefits within the first year of employment but may access financial planning resources",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR after completion of 1 year of service, with notification within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 560,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "RetirementBenefit": "Up to PKR 1,000,000 for immediate family members",
+    "BenefitDetails": "Presidents become eligible for retirement benefits for immediate family members (spouse, children, or parents) after 1 year of employment, disbursed as a lump-sum contribution to a designated retirement plan",
+    "EligibilityCriteria": "Employees must have completed at least 1 year of continuous employment with the company and maintain satisfactory performance",
+    "ApprovalProcess": "Retirement benefit requests are reviewed by HR with verification of eligibility and approval granted within 10 business days",
+    "Version": "1.1"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "md_id": "101",
+    "Version": "1.1",
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Must disclose any conflicts (actual/potential/perceived) within 5 business days via the SECP-compliant HR portal. Includes: relationships with Pakistani vendors, familial ties in competing institutions, or secondary employment at Pakistani universities/think tanks. Disclosures must be bilingual (Urdu/English) per Article 19 of the Companies Act 2017.",
+    "ProhibitedActivities": "No external employment at Pakistani competitors (HEC-recognized institutions). No gifts over PKR 5,000 from vendors (including Eid/Baisakhi gifts). No unauthorized use of research data per Pakistan Electronic Crime Act 2016.",
+    "ResolutionProcess": "Supervisor reviews with HR within 48 hours. Final decision by Institutional Ethics Committee (per HEC guidelines) within 10 days. Appeals may be filed with SECP within 30 days.",
+    "Consequences": "First violation: Written warning + mandatory NAEAC ethics training. Second: Suspension reported to HEC. Third: Termination with potential blacklisting by Pakistan Science Foundation."
+  },
+  {
+    "md_id": "102",
+    "Version": "1.1",
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Disclosure within 3 business days via SECP-approved portal, including: 1) Collaborations with Pakistani universities 2) Funding from Pakistani govt grants (HEC/NRPU) 3) Family ties to regulatory bodies (e.g., DRAP, PEC). Bilingual attestation required per FBR rules.",
+    "ProhibitedActivities": "No paid consultancies at Pakistani competitors (listed on PSX). No gifts over PKR 5,000 (including wedding invitations). No research involving relatives per Bioethics Committee of Pakistan guidelines.",
+    "ResolutionProcess": "Department Head + HEC representative review within 5 days. May involve Pakistan Academy of Sciences for technical violations.",
+    "Consequences": "First violation: 6-month monitoring by HEC. Second: Retraction notice in Pakistani journals. Third: Termination + reporting to Pakistan Medical & Dental Council (if applicable)."
+  },
+  {
+    "md_id": "103",
+    "Version": "1.1",
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Full disclosure within 5 days including: 1) Family employment in Pakistani competitors (e.g., Jazz, PTCL) 2) Investments in PSX-listed vendors 3) Advisory roles for Pakistani regulators. Must comply with SECP Corporate Governance Regulations 2019.",
+    "ProhibitedActivities": "No consulting for Pakistani competitors (defined by SECP market share thresholds). No gifts over PKR 10,000 (including Hajj/Umrah sponsorships). No misuse of company assets per Pakistan Penal Code Section 403.",
+    "ResolutionProcess": "HR + Legal review within 7 days, with potential referral to SECP Whistleblower Office. Final decision per Companies Act 2017 Section 166.",
+    "Consequences": "First violation: Mandatory SECP Code of Conduct training. Second: Bonus forfeiture per Income Tax Ordinance 2001. Third: Termination + potential PSX disclosure."
+  },
+  {
+    "md_id": "104",
+    "Version": "1.1",
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Comprehensive disclosure within 3 days including: 1) PSX investments exceeding 1% 2) Family political ties (NA/PA members) 3) Board memberships in Pakistani NGOs. Requires notarized affidavit per Qanun-e-Shahadat Order 1984.",
+    "ProhibitedActivities": "No paid work for Pakistani competitors (including through third parties in UAE/KSA). No gifts over PKR 10,000 annually (including Zakat receipts). No undisclosed training at competitor institutes (e.g., LUMS, IBA).",
+    "ResolutionProcess": "Joint review by HR + SECP-nominated auditor. Binding arbitration per Pakistan Arbitration Act 1940 if disputed.",
+    "Consequences": "First violation: Public apology in major Pakistani newspapers. Second: 12-month promotion freeze. Third: Termination + FBR tax audit trigger."
+  },
+  {
+    "md_id": "105",
+    "Version": "1.1",
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Disclosure within 3 days including: 1) Investments in Pakistani blue-chip stocks 2) Speaking fees over PKR 100,000 3) Family agricultural land dealings with vendors. Must comply with SECP Non-Banking Finance Companies Regulations.",
+    "ProhibitedActivities": "No stakes in Pakistani vendors (including through mutual funds). No gifts over PKR 15,000 (including livestock during Eid). No moonlighting without SBP approval for financial sector analysts.",
+    "ResolutionProcess": "HR + Internal Audit review per SBP Banking Surveillance Department guidelines. May involve FIA Cyber Crime Wing for digital forensics.",
+    "Consequences": "Bonus disqualification per SECP Listed Companies Regulations. Severe cases reported to Pakistan Analyst Certification Board."
+  },
+  {
+    "md_id": "106",
+    "Version": "1.1",
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Enhanced disclosure within 2 days including: 1) Full PSX portfolio 2) Spouse employment in Pakistani banks/regulators 3) Political donations over PKR 50,000. Quarterly FBR tax clearance required.",
+    "ProhibitedActivities": "No vendor ownership (including family-owned SMEs). No gifts over PKR 15,000 (including free Hajj packages). No teaching at Pakistani competitor institutions without SECP approval.",
+    "ResolutionProcess": "Forensic audit by SECP-registered firm. Findings presented to SBP Financial Monitoring Unit if suspicious transactions found.",
+    "Consequences": "50% bonus reduction + potential AML Act 2010 reporting for financial sector violations."
+  },
+  {
+    "md_id": "107",
+    "Version": "1.1",
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Comprehensive disclosure within 2 days including: 1) Family employment in Pakistani vendors 2) Property deals with suppliers 3) Gifts received during Ramadan/Eid. Must comply with SBP Prudential Regulations.",
+    "ProhibitedActivities": "No relatives (extended to cousins) working for vendors (e.g., Nestle Pakistan, Engro). No gifts over PKR 20,000 (including wedding cash gifts). No undisclosed NADRA/FIA contacts.",
+    "ResolutionProcess": "HR-Legal review with potential referral to SBP Banking Ombudsman. Binding per Companies Act 2017.",
+    "Consequences": "First violation: Reprimand + 12-month pay freeze. Second: Demotion per Industrial Relations Act 2012. Third: Termination + PSX disclosure."
+  },
+  {
+    "md_id": "108",
+    "Version": "1.1",
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Immediate disclosure (1 day) including: 1) Romantic relationships with Pakistani subordinates 2) Litigation in Pakistani courts 3) Side businesses registered with FBR. Bi-monthly SECP e-filing required.",
+    "ProhibitedActivities": "No relatives (3rd degree) in Pakistani vendors. No gifts over PKR 20,000 (including free school admissions). No undisclosed PEP (Politically Exposed Person) relationships.",
+    "ResolutionProcess": "Forensic review by SECP-approved auditor. Electronic evidence collected per Electronic Transactions Ordinance 2002.",
+    "Consequences": "Public reprimand + 24-month promotion freeze. Severe cases reported to NAB per Ehtesab Act 1997."
+  },
+  {
+    "md_id": "109",
+    "Version": "1.1",
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Immediate disclosure (12 hours) including: 1) Board memberships in Pakistani companies 2) Consultancies for provincial govts 3) Media relationships (e.g., Jang Group). Monthly SBP Asset Declaration required.",
+    "ProhibitedActivities": "No board seats at Pakistani competitors (e.g., PSO vs Shell Pakistan). No gifts over PKR 30,000 (including free hospital treatments). No undisclosed GEO/ARY appearances.",
+    "ResolutionProcess": "Conflict Review Committee per SECP Code of Corporate Governance. Includes independent director from PSX.",
+    "Consequences": "Suspension + potential SECP Section 506 penalties for listed companies."
+  },
+  {
+    "md_id": "110",
+    "Version": "1.1",
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Real-time disclosure (4 hours) including: 1) Outside income from Pakistani sources 2) NAB/FIA inquiries 3) Regulatory contacts (e.g., CCP, OGRA). Daily SBP STR reporting required.",
+    "ProhibitedActivities": "No fiduciary roles in Pakistani entities without SECP approval. No gifts over PKR 30,000 (including free Hajj sponsorships). No investments over PKR 2M in vendor supply chains.",
+    "ResolutionProcess": "CRC investigation with FIA support. May trigger SBP Anti-Money Laundering protocols.",
+    "Consequences": "6-month suspension + clawback per SECP Listed Companies Regulations."
+  },
+  {
+    "md_id": "111",
+    "Version": "1.1",
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Instant disclosure (2 hours) including: 1) PSX investments 2) Family industrial interests 3) Contacts with Pakistani regulators. Pre-approval required per SBP Foreign Exchange Manual.",
+    "ProhibitedActivities": "No investments in Pakistani competitors (including through ICP funds). No gifts over PKR 40,000 (including free Hajj packages). No undisclosed PTA/FBR interactions.",
+    "ResolutionProcess": "Executive Committee review per SECP Public Offerings Regulations. Mandatory PSX disclosure if material.",
+    "Consequences": "Termination + SECP Section 304 clawbacks. Potential NAB referral under Ehtesab Act."
+  },
+  {
+    "md_id": "112",
+    "Version": "1.1",
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Continuous disclosure including: 1) All Pakistani bank accounts 2) Derivative positions 3) Relationships with SBP officials. 24/7 monitoring per SBP AML/CFT guidelines.",
+    "ProhibitedActivities": "No short selling of Pakistani securities. No gifts over PKR 40,000 (including free school admissions). No undisclosed contacts with proxy advisors.",
+    "ResolutionProcess": "Expedited review with SECP involvement. May trigger SBP Enforcement Department investigation.",
+    "Consequences": "Termination + FBR audit + potential disqualification under Companies Act."
+  },
+  {
+    "md_id": "113",
+    "Version": "1.1",
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Real-time disclosure (30 mins) including: 1) Pakistani private equity holdings 2) Provincial govt contracts 3) Relationships with Pakistani media. Quarterly FBR wealth statements required.",
+    "ProhibitedActivities": "No outside employment (including honorary roles). No gifts over PKR 50,000 (including free Hajj packages). No personal use of company vehicles per FBR rules.",
+    "ResolutionProcess": "Full Board review per SECP Code of Corporate Governance. Mandatory PSX 8-K filing.",
+    "Consequences": "Termination + SECP Section 16(a) reporting. Potential NAB asset freeze."
+  },
+  {
+    "md_id": "114",
+    "Version": "1.1",
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Constant disclosure (15 mins) including: 1) Pakistani political donations 2) Family agricultural income 3) Contacts with Pakistani regulators. Bi-weekly SBP reporting required.",
+    "ProhibitedActivities": "No trading during Pakistani financial reporting seasons. No gifts over PKR 50,000 (including wedding gifts). No undisclosed relationships with rating agencies.",
+    "ResolutionProcess": "Emergency Board meeting with SECP observer. Mandatory PSX disclosure within 24 hours.",
+    "Consequences": "Termination + clawback of 3 years' bonuses. Potential NAB reference."
+  },
+  {
+    "md_id": "115",
+    "Version": "1.1",
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Instantaneous disclosure (5 mins) including: 1) Related-party transactions per SECP Regulations 2) NAB/FIA inquiries 3) Whistleblower contacts. Annual FBR forensic audit required.",
+    "ProhibitedActivities": "No relationships with Pakistani vendors (including distant relatives). No gifts over PKR 100,000 (including Umrah packages). No undisclosed PSX trades.",
+    "ResolutionProcess": "Full Board review with SECP-nominated auditor. Mandatory PSX 8-K filing.",
+    "Consequences": "Termination + SECP Section 302 penalties. Potential disqualification under Companies Act."
+  },
+  {
+    "md_id": "116",
+    "Version": "1.1",
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Continuous AI monitoring including: 1) Pakistani real estate transactions 2) Family trust activities 3) Contacts with Pakistani regulators. Real-time SBP reporting.",
+    "ProhibitedActivities": "No undisclosed related-party transactions per SECP Regulations. No gifts over PKR 100,000 (including political fundraising). No misuse of insider information.",
+    "ResolutionProcess": "Emergency Board meeting with SECP observer. Mandatory PSX filing within 4 hours.",
+    "Consequences": "Resignation + SECP Section 16(b) disgorgement. Potential NAB proceedings."
+  },
+  {
+    "md_id": "117",
+    "Version": "1.1",
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Atomic-level disclosure (1 min) including: 1) Offshore Pakistani holdings 2) Family business in CPEC projects 3) Contacts with SBP leadership. Daily FBR e-filing required.",
+    "ProhibitedActivities": "No financial ties to Pakistani vendors/competitors. No gifts over PKR 150,000 (including foreign trips). No undisclosed contacts with activist investors.",
+    "ResolutionProcess": "Special Committee review with SECP/FIA participation. Mandatory PSX filing within 2 hours.",
+    "Consequences": "Termination + 5-year bonus clawback. Mandatory NAB disclosure."
+  },
+  {
+    "md_id": "118",
+    "Version": "1.1",
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Pre-emptive disclosure including: 1) Pakistani derivative exposures 2) Family involvement in SBP auctions 3) Contacts with Pakistani political leadership. Real-time SECP monitoring.",
+    "ProhibitedActivities": "No synthetic investments in Pakistani markets. No gifts over PKR 150,000 (including foreign properties). No undisclosed proxy advisor relationships.",
+    "ResolutionProcess": "Immediate Committee review with SECP Chair. PSX trading halt during investigation.",
+    "Consequences": "Termination + SOX 302 certification revocation. Potential FBR criminal referral."
+  },
+  {
+    "md_id": "119",
+    "Version": "1.1",
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "DisclosureRequirement": "Pre-cognitive disclosure including: 1) Global Pakistani diaspora investments 2) Political exposures in Pakistani parties 3) Family assets in Pakistani tax havens. 24/7 SECP surveillance.",
+    "ProhibitedActivities": "No outside business interests (including honorary Pakistani roles). No gifts over PKR 200,000 (including foreign assets). No undisclosed major shareholder contacts.",
+    "ResolutionProcess": "Immediate independent review with SECP/SBP/FBR. Mandatory PSX 8-K within 1 hour.",
+    "Consequences": "Termination + forfeiture of all equity. Mandatory NAB reference + public disclosure."
+  },
+  {
+    "md_id": "120",
+    "Version": "1.1",
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "DisclosureRequirement": "Prescient disclosure using SBP-approved AI tools. Includes: 1) Pakistani dynastic wealth 2) Geopolitical risks in CPEC 3) Predictive Pakistani market positions. Real-time FBR integration.",
+    "ProhibitedActivities": "No personal trading in Pakistani securities. No gifts over PKR 200,000 (including foreign education). No undisclosed sovereign wealth fund contacts.",
+    "ResolutionProcess": "Instantaneous SECP/SBP/NAB tripartite review. Automatic PSX trading suspension.",
+    "Consequences": "Termination + 5-year compensation clawback. Criminal referral under Pakistan Penal Code."
+  }
+]

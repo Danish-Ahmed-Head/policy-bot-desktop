@@ -1,0 +1,202 @@
+[
+  {
+    "md_id": 641,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including career counseling, relocation assistance up to PKR 20,000, and onboarding for new role within the company",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with satisfactory performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months in current role; HR assigns transition advisor within 5 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 642,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including career counseling, relocation assistance up to PKR 30,000, and tailored onboarding with mentor assignment",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with satisfactory performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months in current role; HR assigns transition advisor within 5 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 643,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including career planning sessions, relocation assistance up to PKR 40,000, and 2-week onboarding program",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with satisfactory performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months; HR review and advisor assignment within 7 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 644,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including career planning, relocation assistance up to PKR 50,000, and 3-week onboarding with mentor support",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with satisfactory performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months; HR review and advisor assignment within 7 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 645,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including career coaching, relocation assistance up to PKR 60,000, and 4-week onboarding with technical training",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with above-average performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months; HR and department head review within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 646,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including career coaching, relocation assistance up to PKR 75,000, and 6-week onboarding with leadership mentoring",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with above-average performance",
+    "SupportProcess": "Submit request via online HR portal after 6 months; HR and department head review within 10 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 647,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including leadership coaching, relocation assistance up to PKR 100,000, and 2-month onboarding with team integration",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with strong performance evaluations",
+    "SupportProcess": "Submit request via online HR portal; HR, department head, and VP review within 12 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 648,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including leadership coaching, relocation assistance up to PKR 120,000, and 3-month onboarding with executive mentoring",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with strong performance evaluations",
+    "SupportProcess": "Submit request via online HR portal; HR, department head, and VP review within 12 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 649,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including executive coaching, relocation assistance up to PKR 150,000, and 4-month onboarding with strategic training",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with outstanding performance",
+    "SupportProcess": "Submit request via online HR portal; HR, VP, and CHRO review within 15 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 650,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including executive coaching, relocation assistance up to PKR 200,000, and 6-month onboarding with leadership integration",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with outstanding performance",
+    "SupportProcess": "Submit request via online HR portal; HR, VP, and CHRO review within 15 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 651,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including personalized coaching, relocation assistance up to PKR 300,000, and 6-month onboarding with C-suite exposure",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exceptional performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CHRO, and CEO review within 20 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 652,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including personalized coaching, relocation assistance up to PKR 400,000, and 9-month onboarding with global leadership training",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exceptional performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CHRO, and CEO review within 20 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 653,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including executive advisory, relocation assistance up to PKR 500,000, and 9-month onboarding with board-level mentoring",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exemplary performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and board committee review within 25 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 654,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including executive advisory, relocation assistance up to PKR 600,000, and 12-month onboarding with strategic leadership training",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exemplary performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and board committee review within 25 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 655,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including governance coaching, relocation assistance up to PKR 750,000, and 12-month onboarding with board integration",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with outstanding leadership performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and governance committee review within 30 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 656,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including governance coaching, relocation assistance up to PKR 1,000,000, and 18-month onboarding with global board exposure",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with outstanding leadership performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and governance committee review within 30 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 657,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including strategic advisory, relocation assistance up to PKR 1,500,000, and 18-month onboarding with C-suite integration",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exceptional strategic performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and compensation committee review within 30 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 658,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including strategic advisory, relocation assistance up to PKR 2,000,000, and 24-month onboarding with global leadership mentoring",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exceptional strategic performance",
+    "SupportProcess": "Submit request via online HR portal; HR, CEO, and compensation committee review within 30 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 659,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "TransitionSupport": "Transition support including global advisory, relocation assistance up to PKR 3,000,000, and 24-month onboarding with board and shareholder engagement",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exemplary enterprise leadership",
+    "SupportProcess": "Submit request via online HR portal; HR, board, and shareholder committee review within 35 business days",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 660,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "TransitionSupport": "Transition support including global advisory, unlimited relocation assistance, and 36-month onboarding with global thought leadership integration",
+    "EligibilityCriteria": "Employees must have completed at least 6 months of continuous employment with exemplary enterprise leadership",
+    "SupportProcess": "Submit request via online HR portal; HR, board, and shareholder committee review within 35 business days",
+    "Version": "1.1"
+  }
+]

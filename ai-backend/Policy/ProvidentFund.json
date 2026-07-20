@@ -1,0 +1,202 @@
+[
+  {
+    "md_id": 481,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 30,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 482,
+    "PolicyId": "01",
+    "Role": "ResearchAssistant",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 40,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 483,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 40,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 484,
+    "PolicyId": "02",
+    "Role": "Associate",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 50,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 485,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 50,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 486,
+    "PolicyId": "03",
+    "Role": "Analyst",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 60,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 487,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 60,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 488,
+    "PolicyId": "04",
+    "Role": "AssistantManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 75,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 489,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 75,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 490,
+    "PolicyId": "05",
+    "Role": "DeputyManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 100,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 491,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 100,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 492,
+    "PolicyId": "06",
+    "Role": "SeniorManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 150,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": "493",
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 150,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 494,
+    "PolicyId": "07",
+    "Role": "GeneralManager",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 180,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 495,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 180,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 496,
+    "PolicyId": "08",
+    "Role": "Director",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 200,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 497,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 200,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 498,
+    "PolicyId": "09",
+    "Role": "VicePresident",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 250,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 499,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "0-1 years",
+    "AnnualContribution": "Up to 220,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  },
+  {
+    "md_id": 500,
+    "PolicyId": "10",
+    "Role": "President",
+    "ExperienceRange": "1-2 years",
+    "AnnualContribution": "Up to 300,000",
+    "LoanFacility": "Loan available for medical emergencies, education expenses, or home purchase, with HR approval within 5 business days",
+    "WithdrawalConditions": "Retirement, permanent disability (with medical documentation), termination of employment, or major financial hardship (with HR approval and documented proof)",
+    "Version": "1.1"
+  }
+]
