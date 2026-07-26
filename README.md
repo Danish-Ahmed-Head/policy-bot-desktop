@@ -1,6 +1,6 @@
-# PolicyBot Desktop — HR Policy Assistant (C# WPF)
+# PolicyBot Desktop, HR Policy Assistant (C# WPF)
 
-A Windows desktop application for HR policy management and employee assistance. Built with C# WPF, Firebase Firestore, and SQL Server. This is the desktop version of the PolicyBot system — employees and admins use a native Windows app instead of a web browser.
+A Windows desktop application for HR policy management and employee assistance. Built with C# WPF, Firebase Firestore, and SQL Server. This is the desktop version of the PolicyBot system, employees and admins use a native Windows app instead of a web browser.
 
 ---
 
@@ -45,7 +45,7 @@ A Windows desktop application for HR policy management and employee assistance. 
 !bot/
 ├── MainWindow.xaml / .cs        # App entry point and main navigation
 ├── LoginWindow.xaml / .cs       # Login screen (if separate)
-├── AdminWindow.xaml / .cs       # Admin dashboard — manage users and policies
+├── AdminWindow.xaml / .cs       # Admin dashboard, manage users and policies
 ├── EmployeeWindow.xaml / .cs    # Employee chatbot interface
 ├── HRWindow.xaml / .cs          # HR manager view
 ├── App.xaml / .cs               # Application-level config
@@ -72,31 +72,31 @@ A Windows desktop application for HR policy management and employee assistance. 
    - Install with: **.NET desktop development** workload
 2. **SQL Server** (Express edition is free)
    - Download: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
-3. **SQL Server Management Studio (SSMS)** — to view and manage the database
+3. **SQL Server Management Studio (SSMS)**, to view and manage the database
    - Download: https://aka.ms/ssmsfullsetup
 4. **.NET Framework 4.7.2 or later** (usually included with Windows)
 
 ### Required Accounts / Keys
 - **Firebase project** with Firestore enabled
-- Firebase service account key (JSON file) — see Setup below
+- Firebase service account key (JSON file), see Setup below
 
 ---
 
 ## Setup & Installation
 
-### Step 1 — Clone or download the project
+### Step 1, Clone or download the project
 ```bash
 git clone https://github.com/Danish-Ahmed-Head/repository.git
 cd repository
 ```
 
-### Step 2 — Set up Firebase
+### Step 2, Set up Firebase
 
 1. Go to [Firebase Console](https://console.firebase.google.com/)
 2. Create a new project (or use an existing one)
 3. Enable **Firestore Database** (Start in test mode for development)
 4. Go to **Project Settings → Service Accounts**
-5. Click **"Generate new private key"** — this downloads a JSON file
+5. Click **"Generate new private key"**, this downloads a JSON file
 6. **Rename the file** to match what the code expects, or update the path in `FirestoreService.cs`
 7. Place the JSON file in the project root folder
 
@@ -106,14 +106,14 @@ cd repository
 >
 > **Important**: Never commit real service account keys to GitHub. Replace these with your own.
 
-### Step 3 — Set up SQL Server
+### Step 3, Set up SQL Server
 
 1. Open **SQL Server Management Studio (SSMS)**
 2. Connect to your local SQL Server instance (usually `localhost` or `.\SQLEXPRESS`)
 3. Create a new database called `PolicyDB` (or update the connection string in `SQLService.cs`)
 4. The app will create the necessary tables on first run
 
-### Step 4 — Open in Visual Studio
+### Step 4, Open in Visual Studio
 
 1. Open Visual Studio 2022
 2. Click **"Open a project or solution"**
@@ -121,7 +121,7 @@ cd repository
 4. Wait for NuGet packages to restore automatically
 5. If packages don't restore: right-click the solution → **"Restore NuGet Packages"**
 
-### Step 5 — Update connection strings
+### Step 5, Update connection strings
 
 In `SQLService.cs`, find the connection string and update it to match your SQL Server:
 ```csharp
@@ -131,7 +131,7 @@ string connectionString = "Server=localhost;Database=PolicyDB;Integrated Securit
 
 In `FirestoreService.cs`, confirm the path to your Firebase JSON key file.
 
-### Step 6 — Build and Run
+### Step 6, Build and Run
 
 1. Press **F5** (or click the green "Start" button) in Visual Studio
 2. The app will compile and launch
@@ -170,21 +170,21 @@ Firebase Firestore (Cloud) ←────────────────�
      Accessible from anywhere                       Works offline
 ```
 
-- `FirestoreToSqlService.cs` — pulls data from Firestore and saves to SQL
-- `SqlChangeDetector.cs` — watches for changes in SQL and pushes to Firestore
-- `PolicySyncManager.cs` — manages the sync schedule and conflict resolution
-- `DynamicFirestoreToSqlSync.cs` — automatically syncs any collection without hardcoding table names
+- `FirestoreToSqlService.cs`, pulls data from Firestore and saves to SQL
+- `SqlChangeDetector.cs`, watches for changes in SQL and pushes to Firestore
+- `PolicySyncManager.cs`, manages the sync schedule and conflict resolution
+- `DynamicFirestoreToSqlSync.cs`, automatically syncs any collection without hardcoding table names
 
 ---
 
 ## Features
 
-- **Role-based access** — employees see only what applies to them
-- **Real-time sync** — policy updates reflect immediately across all users
-- **Offline support** — SQL Server local cache works without internet
-- **Chat history** — all questions and answers are saved per user
-- **Admin controls** — full CRUD for users and policies
-- **Clean WPF UI** — native Windows look and feel with custom styling
+- **Role-based access**, employees see only what applies to them
+- **Real-time sync**, policy updates reflect immediately across all users
+- **Offline support**, SQL Server local cache works without internet
+- **Chat history**, all questions and answers are saved per user
+- **Admin controls**, full CRUD for users and policies
+- **Clean WPF UI**, native Windows look and feel with custom styling
 
 ---
 
@@ -203,9 +203,9 @@ Firebase Firestore (Cloud) ←────────────────�
 
 ## Known Limitations
 
-- Passwords are currently stored/compared in plain text — hashing should be added before production
+- Passwords are currently stored/compared in plain text, hashing should be added before production
 - Service account JSON files should be stored securely (not in the repository)
-- The SQL Server connection string is hardcoded — should be moved to a config file
+- The SQL Server connection string is hardcoded, should be moved to a config file
 
 ---
 
