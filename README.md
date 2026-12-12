@@ -18,7 +18,7 @@ A Windows desktop application for HR policy management and employee assistance. 
 
 | Screen | Description |
 |---|---|
-| Login | Secure login for employees and admins |
+| Login | Login for employees and admins |
 | Employee Dashboard | Chat interface for asking policy questions |
 | Admin Dashboard | Policy management and user administration |
 | HR Window | HR-specific views and reporting |
@@ -100,11 +100,7 @@ cd repository
 6. **Rename the file** to match what the code expects, or update the path in `FirestoreService.cs`
 7. Place the JSON file in the project root folder
 
-> The project currently contains two service account files:
-> - `pacific-attic-399403-3827a73aafbe.json`
-> - `pacific-attic-399403-ce68c068d6e1.json`
->
-> **Important**: Never commit real service account keys to GitHub. Replace these with your own.
+> **Important**: Never commit real service account keys to GitHub. Use your own key file.
 
 ### Step 3, Set up SQL Server
 
@@ -224,9 +220,9 @@ This desktop app is part of the **PolicyBot FYP system**. The web version is als
 
 This project was built as a **Final Year Project (FYP)** at KIET (Karachi Institute of Economics and Technology).
 
-- **Developer**: Danish Ahmed
+- **Team**: Danish Ahmed and FYP teammates
 - **Institution**: KIET
-- **Year**: 2025–2026
+- **Year**: 2024–2025
 - **Project Type**: HR Policy Management System with AI Chatbot
 
 ---
